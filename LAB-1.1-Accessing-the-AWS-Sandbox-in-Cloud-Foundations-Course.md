@@ -149,5 +149,6 @@ Screenshot of successful SSH to the EC2.
 
 ### Deliverable 4:
 
-<img width="710" height="246" alt="{EED3C24C-CC84-49BE-994D-04C761A1570E}" src="https://github.com/user-attachments/assets/7ec800bb-67c8-4642-a2a0-a8e8cdd0beb8" />
+<img width="609" height="244" alt="{EB1BA538-B4A6-4E65-894C-D54C80538AC7}" src="https://github.com/user-attachments/assets/23291022-2c5f-492e-9758-d26f96ba2ec4" />
+
 
