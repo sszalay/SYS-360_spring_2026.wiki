@@ -103,4 +103,8 @@ Next in the Console Home follow these steps to Launch an EC2 Instance:
 
 * It will take a few minutes to initialize
 
+<img width="251" height="103" alt="{C67DB6AE-8F57-4A13-A2F2-6FFAFE15DC63}" src="https://github.com/user-attachments/assets/e3db0a9b-2108-4b34-b992-9a70d64efa9a" />
+
+<img width="186" height="83" alt="{FC701D77-2260-4D8A-9B47-B20B8D48591E}" src="https://github.com/user-attachments/assets/5910b57a-251b-4435-abde-d19612e3aaf1" />
+
 9.
