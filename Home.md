@@ -4,5 +4,5 @@
 
 ## labs:
 
-* [LAB 1.1](LAB-1.1)
+* [LAB 1.1 Accessing the AWS Sandbox in Cloud Foundations Course](LAB-1.1-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course)
 * [LAB 1.2](LAB-1.2)
