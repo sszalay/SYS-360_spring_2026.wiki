@@ -74,11 +74,33 @@ Next in the Console Home follow these steps to Launch an EC2 Instance:
 <img width="377" height="239" alt="{21D2F31E-54B1-4379-80C1-BEAC86D0551C}" src="https://github.com/user-attachments/assets/b94e51a2-dcda-4d20-8916-9bdba5de3d85" />
 
 * Click on Instances from the side menu
+
+<img width="220" height="360" alt="{CBEA95E2-35AD-48F9-9841-1DF68F4D5D20}" src="https://github.com/user-attachments/assets/5c18a0e4-b51b-4b89-8245-ceab64e465e2" />
+
 * `Launch instances` button will take you to `Launch an Instance` page
+
+<img width="209" height="91" alt="{64423A25-F54E-4400-B2C1-B77DEC646940}" src="https://github.com/user-attachments/assets/0ddb5e93-d7d0-46a0-a5ef-911bfafe2f53" />
+
 * Use your name for the Name field under Name and tags
+
+<img width="276" height="230" alt="{71641AD2-0227-45C3-862B-739CE58D4A9F}" src="https://github.com/user-attachments/assets/b4878d98-106e-4c26-8b09-d0854a0943cf" />
+
 * Other Settings: Amazon Linux, t3.micro free tier, Default key pair (vockey)
+
+<img width="113" height="157" alt="{39FA1CA7-D8E2-4810-9F90-59A7584CB999}" src="https://github.com/user-attachments/assets/44ee504a-90f1-46e8-b0b1-0cf3963a0741" />
+
+<img width="217" height="123" alt="{C20204C5-D705-4D21-A1A7-5E678AD33F9A}" src="https://github.com/user-attachments/assets/fc3de437-665e-44d6-88f6-78bbff10cb19" />
+
+<img width="199" height="186" alt="{5B4C0EEA-132B-4943-AF19-8631E448F14C}" src="https://github.com/user-attachments/assets/0dbde8e9-e650-4666-b751-85d19dc362ed" />
+
 * Create new Security group that allows Inbound SSH for anywhere
+
+<img width="529" height="167" alt="{88FDF11E-6D23-4702-BFE0-6F32A2C4644D}" src="https://github.com/user-attachments/assets/6fa81563-a3eb-4e30-9cfa-b08b302c2304" />
+
 * Launch instance
+
+<img width="217" height="68" alt="{C13276D4-89E2-4C82-AF5D-4AF7329F07AF}" src="https://github.com/user-attachments/assets/fdce60e1-a116-4aa7-a846-beac4447b775" />
+
 * It will take a few minutes to initialize
 
 9.
