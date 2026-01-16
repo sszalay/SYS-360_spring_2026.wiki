@@ -71,7 +71,7 @@ Next in the Console Home follow these steps to Launch an EC2 Instance:
 * Search EC2 at top
 * Go to EC2 Dashboard
 * Click on Instances from the side menu
-* `Launch instances` button will take you to "Launch an Instance" page
+* `Launch instances` button will take you to `Launch an Instance` page
 * Use your name for the Name field under Name and tags
 * Other Settings: Amazon Linux, t3.micro free tier, Default key pair (vockey)
 * Create new Security group that allows Inbound SSH for anywhere
