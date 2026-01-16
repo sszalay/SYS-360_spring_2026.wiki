@@ -46,4 +46,11 @@ After waiting a little bit it should say 'Lab is ready'.
 
 ### Deliverable 1:
 
+For this first deliverable run this command in the terminal:
+
+```
+aws sts get-caller-identity
+```
+
+<img width="592" height="140" alt="{A9647BBC-0C21-4762-B573-3A58641B8FE1}" src="https://github.com/user-attachments/assets/003de5de-0f1c-4961-a498-74dfabc251c2" />
 
