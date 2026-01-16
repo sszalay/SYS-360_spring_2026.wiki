@@ -108,3 +108,12 @@ Next in the Console Home follow these steps to Launch an EC2 Instance:
 <img width="186" height="83" alt="{FC701D77-2260-4D8A-9B47-B20B8D48591E}" src="https://github.com/user-attachments/assets/5910b57a-251b-4435-abde-d19612e3aaf1" />
 
 9.
+
+For deliverable 3 go back to the `Instances` page and take a screen shot of the `EC2` you just made saying running.
+
+### Deliverable 3:
+
+<img width="971" height="59" alt="{2E97CFF7-9AA3-4F3C-9EDD-9C479FBFB178}" src="https://github.com/user-attachments/assets/c5b86dba-2b40-4603-b031-62581f5e6f81" />
+
+10.
+
