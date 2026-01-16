@@ -117,3 +117,48 @@ For deliverable 3 go back to the `Instances` page and take a screen shot of the 
 
 10.
 
+Go back to the original terminal screen (before the Console Home) on the left side of the screen read the section called `Accessing EC2 instances`.
+
+<img width="484" height="156" alt="{34AF58D3-5A55-464A-B492-748B148FA237}" src="https://github.com/user-attachments/assets/640be2a1-fc34-4953-b6bf-8e1c95d7e7be" />
+
+11.
+
+Follow these steps for accessing the EC2:
+
+* Click `Details` in the top right then click `show` in the drop down
+
+<img width="184" height="131" alt="{D38D6F82-C756-4F10-BB94-AAFB50993C18}" src="https://github.com/user-attachments/assets/e1952959-3384-4dac-9157-3ee9c0d270df" />
+
+* A Credentials window will pop-up select `Download PEM`
+
+<img width="645" height="552" alt="{423AD839-FE2E-44E4-A59B-7A07770A5CD8}" src="https://github.com/user-attachments/assets/311002d9-4563-48d5-8089-d76ac66aff9b" />
+
+* Then open up Powershell on your host machine and go to the folder where the .pem is located
+
+<img width="639" height="260" alt="{CCD6499C-99C9-4AC4-9E73-74C8268E212E}" src="https://github.com/user-attachments/assets/4da8ab71-0ba0-42a3-9a59-e64e2685d67e" />
+
+* Then make sure that `PuTTY` is installed as we are now following the Linux instructions even though we are on windows
+
+<img width="422" height="418" alt="{E691EA18-31C1-4FB3-950B-8F37FB4FFBC6}" src="https://github.com/user-attachments/assets/96dbf806-db5c-4378-9aa7-e3c02f145617" />
+
+* In PuTTY click the `Connection` tab and set the keepalives to `30`
+
+<img width="445" height="272" alt="{97AEBE8A-D285-4C07-B1CF-09BCCAAD6DE0}" src="https://github.com/user-attachments/assets/cd2ad784-cd8e-49e8-9eae-9688f34965ff" />
+
+* Now go back to the `Session` tab in PuTTY. Back in the EC2 instances page click on the instance then under details should be your IP. And add the IP.
+
+<img width="235" height="79" alt="{4CAEC8CE-F9D0-4E3A-9635-3D7C2EF19DEE}" src="https://github.com/user-attachments/assets/e1d959a4-f709-45f5-8914-0d58ab9edf62" />
+
+* Then in PuTTY go to `Connection > SSH > Auth > Credentials`
+
+<img width="117" height="146" alt="{EF7BEA6E-CB4D-4398-9EE8-C96B8647BCEE}" src="https://github.com/user-attachments/assets/24e25b2d-618a-416c-ac91-35f691ac6813" />
+
+* Under private key file for authentication click `browse`. Then choose the file you downloaded. 
+
+<img width="278" height="50" alt="{FCD94B2B-C3AC-4864-9E73-1F36348FA5EA}" src="https://github.com/user-attachments/assets/2d745051-1ae7-401a-ac33-f66ad4ac4b42" />
+
+* Then click `Open`. And then click `Accept` when the warning pops up. It will then ask you to login so login as `ec2-user`
+
+<img width="143" height="75" alt="{C45CE22B-58C6-42B8-9633-2F9755AAB2DC}" src="https://github.com/user-attachments/assets/cf649b16-48bc-4303-86e8-521b0158f356" />
+
+12.
