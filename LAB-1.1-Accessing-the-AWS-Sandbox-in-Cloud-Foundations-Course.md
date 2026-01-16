@@ -65,3 +65,17 @@ For the second deliverable in the top right corner click on the button called `A
 <img width="1270" height="774" alt="{6EF3F4DE-8822-4CB8-9AB0-55BA0D197FF5}" src="https://github.com/user-attachments/assets/7d23cf67-82d7-44e5-841f-7e6eb055d338" />
 
 8.
+
+Next in the Console Home follow these steps to Launch an EC2 Instance:
+
+*Search EC2 at top
+*Go to EC2 Dashboard
+*Click on Instances from the side menu
+*`Launch instances` button will take you to "Launch an Instance" page
+*Use your name for the Name field under Name and tags
+*Other Settings: Amazon Linux, t3.micro free tier, Default key pair (vockey)
+*Create new Security group that allows Inbound SSH for anywhere
+*Launch instance
+*It will take a few minutes to initialize
+
+9.
