@@ -6,21 +6,21 @@
 
 1.
 
-First I went to the invitation email, and clicked 'Get Started' then after a created a new account on the next screen.
+First I went to the invitation email, and clicked `Get Started` then after a created a new account on the next screen.
 
 <img width="650" height="337" alt="{C2C1CAF8-F24C-4454-8AF7-C7954C6A6876}" src="https://github.com/user-attachments/assets/b059e2d8-440f-458c-b9b1-d3ad89ef0696" />
 
 
 2.
 
-After added all of the AWS courses I was invited to I next select the course titled: 'AWS Academy Cloud Foundations'
+After added all of the AWS courses I was invited to I next select the course titled: `AWS Academy Cloud Foundations`
 
 <img width="643" height="510" alt="{AD901D7D-54B7-4BB4-8CA2-C4E75EF05B37}" src="https://github.com/user-attachments/assets/cd70a23e-48c2-42b2-9874-86bf38b813e6" />
 
 
 3.
 
-Then once in said course click on 'Modules' and then scroll all the way to the bottom where it says 'Sandbox Enviroment'
+Then once in said course click on `Modules` and then scroll all the way to the bottom where it says `Sandbox Environment`
 
 <img width="425" height="204" alt="{44900300-7D80-4613-B140-081AAA39E4FA}" src="https://github.com/user-attachments/assets/45ea6425-18a0-4a30-a42c-dc42d919341d" />
 
@@ -32,7 +32,7 @@ Then click on it and open it in another window. Accept the terms. Then your scre
 
 5.
 
-Next in the top right corner click the button 'Start Lab'. It will then pop saying the lab is being created.
+Next in the top right corner click the button `Start Lab`. It will then pop saying the lab is being created.
 
 <img width="300" height="94" alt="{07FF4140-2F16-4A4D-8926-6CEAEEC3CD91}" src="https://github.com/user-attachments/assets/8a75b027-6aea-424f-8331-f8dde6aaf1d4" />
 
@@ -40,7 +40,7 @@ Next in the top right corner click the button 'Start Lab'. It will then pop sayi
 
 6.
 
-After waiting a little bit it should say 'Lab is ready'.
+After waiting a little bit it should say `Lab is ready`.
 
 <img width="207" height="58" alt="{E8E9C6EA-722A-4D4E-A6AE-2ADFCC404730}" src="https://github.com/user-attachments/assets/a9aa3aae-19a5-45c6-957b-149a7eb28d3b" />
 
