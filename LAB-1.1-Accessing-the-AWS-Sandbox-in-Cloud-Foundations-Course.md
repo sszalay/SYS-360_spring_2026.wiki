@@ -56,4 +56,12 @@ aws sts get-caller-identity
 
 7.
 
+For the second deliverable in the top right corner click on the button called `AWS`. Then you will be at the `Console Home` screen.
+
+<img width="354" height="75" alt="{32B42CBA-6801-4F0E-BB45-1F37CED855BE}" src="https://github.com/user-attachments/assets/7adfd588-2380-4eb1-a3c8-f979b6c6a729" />
+
 ### Deliverable 2:
+
+<img width="1270" height="774" alt="{6EF3F4DE-8822-4CB8-9AB0-55BA0D197FF5}" src="https://github.com/user-attachments/assets/7d23cf67-82d7-44e5-841f-7e6eb055d338" />
+
+8.
