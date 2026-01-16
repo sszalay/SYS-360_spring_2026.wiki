@@ -26,3 +26,18 @@ Then once in said course click on 'Modules' and then scroll all the way to the b
 
 4.
 
+Then click on it and open it in another window. Accept the terms. Then your screen should look like this.
+
+<img width="1279" height="819" alt="{4BB1AFD4-9FBC-4E9C-B7E7-41A344998E5B}" src="https://github.com/user-attachments/assets/ef35a9e7-3a33-4cab-b179-a6512863fe85" />
+
+5.
+
+Next in the top right corner click the button 'Start Lab'. It will then pop saying the lab is being created.
+
+<img width="300" height="94" alt="{07FF4140-2F16-4A4D-8926-6CEAEEC3CD91}" src="https://github.com/user-attachments/assets/8a75b027-6aea-424f-8331-f8dde6aaf1d4" />
+
+<img width="592" height="277" alt="{85199694-EC60-4D11-BE38-01E188979451}" src="https://github.com/user-attachments/assets/eb64f7f2-5e1c-4a95-9d9b-02497cc3b1b1" />
+
+6.
+
+### Deliverable 1:
