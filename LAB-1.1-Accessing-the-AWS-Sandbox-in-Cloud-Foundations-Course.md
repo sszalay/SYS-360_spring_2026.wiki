@@ -54,3 +54,6 @@ aws sts get-caller-identity
 
 <img width="592" height="140" alt="{A9647BBC-0C21-4762-B573-3A58641B8FE1}" src="https://github.com/user-attachments/assets/003de5de-0f1c-4961-a498-74dfabc251c2" />
 
+7.
+
+### Deliverable 2:
