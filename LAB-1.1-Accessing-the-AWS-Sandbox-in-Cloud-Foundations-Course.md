@@ -137,5 +137,10 @@ Follow these steps for accessing the EC2:
 
 <img width="639" height="260" alt="{CCD6499C-99C9-4AC4-9E73-74C8268E212E}" src="https://github.com/user-attachments/assets/4da8ab71-0ba0-42a3-9a59-e64e2685d67e" />
 
+* Then grab the IP from the Instances page and run this command:
+
+```
+ssh -i <filename>.pem ec2-user@<public-ip-address>
+```
 
 12.
