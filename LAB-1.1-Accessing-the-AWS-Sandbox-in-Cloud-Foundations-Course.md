@@ -40,4 +40,10 @@ Next in the top right corner click the button 'Start Lab'. It will then pop sayi
 
 6.
 
+After waiting a little bit it should say 'Lab is ready'.
+
+<img width="207" height="58" alt="{E8E9C6EA-722A-4D4E-A6AE-2ADFCC404730}" src="https://github.com/user-attachments/assets/a9aa3aae-19a5-45c6-957b-149a7eb28d3b" />
+
 ### Deliverable 1:
+
+
