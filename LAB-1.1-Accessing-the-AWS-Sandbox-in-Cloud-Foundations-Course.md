@@ -69,10 +69,10 @@ For the second deliverable in the top right corner click on the button called `A
 Next in the Console Home follow these steps to Launch an EC2 Instance:
 
 * Search EC2 at top
+* Go to EC2 Dashboard
 
 <img width="377" height="239" alt="{21D2F31E-54B1-4379-80C1-BEAC86D0551C}" src="https://github.com/user-attachments/assets/b94e51a2-dcda-4d20-8916-9bdba5de3d85" />
 
-* Go to EC2 Dashboard
 * Click on Instances from the side menu
 * `Launch instances` button will take you to `Launch an Instance` page
 * Use your name for the Name field under Name and tags
