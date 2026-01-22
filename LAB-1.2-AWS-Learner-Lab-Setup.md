@@ -11,5 +11,22 @@ First I went to the invitation email, and clicked `Get Started` then after a cre
 
 2.
 
+Once in the AWS Learner Lab Canvas course. Click `Modules` then scroll down until you see `Launch AWS Learner Lab`.
 
 <img width="419" height="165" alt="Screenshot 2026-01-22 at 6 29 12 PM" src="https://github.com/user-attachments/assets/f92cf43a-9bb7-4cf2-9414-8d2044384a17" />
+
+3.
+
+Then click `Start Lab` button in the top right.
+
+<img width="105" height="52" alt="Screenshot 2026-01-22 at 6 32 13 PM" src="https://github.com/user-attachments/assets/6dddf640-4ee7-4b56-8b32-db3aede1f6ff" />
+
+4.
+
+
+
+<img width="57" height="37" alt="Screenshot 2026-01-22 at 6 34 22 PM" src="https://github.com/user-attachments/assets/1fac9694-6cc4-478d-b602-9bd186150cf1" />
+
+
+
+
