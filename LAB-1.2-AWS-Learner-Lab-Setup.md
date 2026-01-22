@@ -31,5 +31,24 @@ This icon will turn yellow then green when it is done booting.
 
 5.
 
+Once the icon has turned green you can click it to launch the `Console Home`.
 
+<img width="61" height="37" alt="Screenshot 2026-01-22 at 6 36 21 PM" src="https://github.com/user-attachments/assets/ec76c1a6-67ae-42f5-9d69-2fdd04e954f1" />
+
+<img width="650" height="441" alt="Screenshot 2026-01-22 at 6 38 53 PM" src="https://github.com/user-attachments/assets/cd3873fc-09dd-407d-8864-b39814fef0d3" />
+
+6.
+
+Access the `EC2 Console` by typing it in the search bar.
+
+<img width="496" height="180" alt="Screenshot 2026-01-22 at 6 44 25 PM" src="https://github.com/user-attachments/assets/f0ebdb69-ee4f-4d61-85fd-5e7962f797e2" />
+
+7.
+
+Then select `Key Pairs` from the sidebar.
+
+<img width="191" height="195" alt="Screenshot 2026-01-22 at 6 44 47 PM" src="https://github.com/user-attachments/assets/5b16d008-5040-4215-a673-c4569efa75f8" />
+
+8.
+<img width="164" height="53" alt="Screenshot 2026-01-22 at 6 45 44 PM" src="https://github.com/user-attachments/assets/acdcbc4e-7e34-4358-8ada-2f241dac976a" />
 
