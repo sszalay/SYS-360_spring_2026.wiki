@@ -51,9 +51,19 @@ Then select `Key Pairs` from the sidebar.
 
 8.
 
-Then click on `Create a key pair` on the right side. 
+Then click on `Create key pair` on the right side. 
 
 <img width="164" height="53" alt="Screenshot 2026-01-22 at 6 45 44 PM" src="https://github.com/user-attachments/assets/acdcbc4e-7e34-4358-8ada-2f241dac976a" />
 
 9.
+
+
+<img width="529" height="97" alt="Screenshot 2026-01-22 at 6 48 52 PM" src="https://github.com/user-attachments/assets/29dc5e31-f339-4846-ad2a-d0d37fc9a85f" />
+
+
+
+
+
+
+
 
