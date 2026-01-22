@@ -12,3 +12,4 @@ First I went to the invitation email, and clicked `Get Started` then after a cre
 2.
 
 
+<img width="419" height="165" alt="Screenshot 2026-01-22 at 6 29 12 PM" src="https://github.com/user-attachments/assets/f92cf43a-9bb7-4cf2-9414-8d2044384a17" />
