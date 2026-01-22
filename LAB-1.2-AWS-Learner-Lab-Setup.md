@@ -50,5 +50,10 @@ Then select `Key Pairs` from the sidebar.
 <img width="191" height="195" alt="Screenshot 2026-01-22 at 6 44 47 PM" src="https://github.com/user-attachments/assets/5b16d008-5040-4215-a673-c4569efa75f8" />
 
 8.
+
+Then click on `Create a key pair` on the right side. 
+
 <img width="164" height="53" alt="Screenshot 2026-01-22 at 6 45 44 PM" src="https://github.com/user-attachments/assets/acdcbc4e-7e34-4358-8ada-2f241dac976a" />
+
+9.
 
