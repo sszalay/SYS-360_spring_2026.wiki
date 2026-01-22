@@ -23,10 +23,13 @@ Then click `Start Lab` button in the top right.
 
 4.
 
-
+This icon will turn yellow then green when it is done booting.
 
 <img width="57" height="37" alt="Screenshot 2026-01-22 at 6 34 22 PM" src="https://github.com/user-attachments/assets/1fac9694-6cc4-478d-b602-9bd186150cf1" />
 
+<img width="61" height="37" alt="Screenshot 2026-01-22 at 6 36 21 PM" src="https://github.com/user-attachments/assets/ec76c1a6-67ae-42f5-9d69-2fdd04e954f1" />
+
+5.
 
 
 
