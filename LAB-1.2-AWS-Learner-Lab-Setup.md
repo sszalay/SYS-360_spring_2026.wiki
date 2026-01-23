@@ -131,5 +131,8 @@ Choose SSH from the Type list. In the Source box choose My IP. Then hit create.
 18.
 
 ### Deliverable 2:
+
+Screenshot of the successful creation of the security group.
+
 <img width="631" height="236" alt="Screenshot 2026-01-23 at 8 15 49 AM" src="https://github.com/user-attachments/assets/6433c84b-a940-4054-a283-fb6a7e66e153" />
 
