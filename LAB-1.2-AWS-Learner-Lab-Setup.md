@@ -119,4 +119,17 @@ Choose HTTP from the Type list, and make sure that Source is set to Anywhere.
 
 <img width="904" height="110" alt="Screenshot 2026-01-23 at 8 12 03 AM" src="https://github.com/user-attachments/assets/3b10836e-3407-4006-b70d-3249f1dcadb7" />
 
+
+Choose `HTTPS` from the Type list, and make sure that Source is set to Anywhere.
+
 <img width="834" height="127" alt="Screenshot 2026-01-23 at 8 12 50 AM" src="https://github.com/user-attachments/assets/32caec80-1946-4278-be9b-a72128fb3db4" />
+
+Choose SSH from the Type list. In the Source box choose My IP. Then hit create.
+
+<img width="813" height="118" alt="Screenshot 2026-01-23 at 8 14 03 AM" src="https://github.com/user-attachments/assets/8bd7a35f-ccd9-4c4d-b454-2fad6bb77e1a" />
+
+18.
+
+### Deliverable 2:
+<img width="631" height="236" alt="Screenshot 2026-01-23 at 8 15 49 AM" src="https://github.com/user-attachments/assets/6433c84b-a940-4054-a283-fb6a7e66e153" />
+
