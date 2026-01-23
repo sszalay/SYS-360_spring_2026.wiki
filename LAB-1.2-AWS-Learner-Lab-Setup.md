@@ -69,9 +69,54 @@ Then select a file format and hit create. Then save the file in a safe place.
 
 11.
 
+If you are on Mac or Linux run this command:
 
+```
+chmod 400 my-key-pair.pem
+```
 
+12.
 
+### Deliverable 1:
 
+This is a screenshot of the EC2 Console to show that a key pair was created.
 
+<img width="864" height="284" alt="Screenshot 2026-01-23 at 7 59 18 AM" src="https://github.com/user-attachments/assets/2854ec91-43c8-43ea-a2cc-47f99f9ec2e8" />
 
+13.
+
+For this next part you need your local IP address. Once you have it make sure that in the top right the region is set to US-East 1 (N. Virgina). 
+
+<img width="182" height="36" alt="Screenshot 2026-01-23 at 8 03 35 AM" src="https://github.com/user-attachments/assets/7845292e-4d54-4d7c-86bb-af4f48be2ac8" />
+
+14.
+
+Then under Network & Security select `Security Groups`.
+
+<img width="191" height="67" alt="Screenshot 2026-01-23 at 8 05 10 AM" src="https://github.com/user-attachments/assets/f57ae95c-5dbe-474b-ab80-6ecb69f070d2" />
+
+15.
+
+Then click `Create Security Group` and then fill it with this:
+
+```
+Enter a name for the new security group and a description. Use a name that is easy for you to remember, such as your user name, followed by _SG_, plus the Region name. For example, me_SG_uswest2.
+```
+
+16.
+
+Under the VPC section just select your default region.
+
+<img width="159" height="112" alt="Screenshot 2026-01-23 at 8 10 04 AM" src="https://github.com/user-attachments/assets/8015f221-58af-450e-a4f8-31719a371ba8" />
+
+17.
+
+Now to add new inbound rules click `Add Rules`.
+
+<img width="309" height="163" alt="Screenshot 2026-01-23 at 8 10 48 AM" src="https://github.com/user-attachments/assets/ed49c0ed-5356-48d7-a280-ed811b403bf1" />
+
+Choose HTTP from the Type list, and make sure that Source is set to Anywhere.
+
+<img width="904" height="110" alt="Screenshot 2026-01-23 at 8 12 03 AM" src="https://github.com/user-attachments/assets/3b10836e-3407-4006-b70d-3249f1dcadb7" />
+
+<img width="834" height="127" alt="Screenshot 2026-01-23 at 8 12 50 AM" src="https://github.com/user-attachments/assets/32caec80-1946-4278-be9b-a72128fb3db4" />
