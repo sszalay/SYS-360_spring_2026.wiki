@@ -57,9 +57,17 @@ Then click on `Create key pair` on the right side.
 
 9.
 
+Then enter in a name for the key pair.
 
 <img width="529" height="97" alt="Screenshot 2026-01-22 at 6 48 52 PM" src="https://github.com/user-attachments/assets/29dc5e31-f339-4846-ad2a-d0d37fc9a85f" />
 
+10.
+
+Then select a file format and hit create. Then save the file in a safe place.
+
+<img width="233" height="132" alt="Screenshot 2026-01-22 at 6 51 59 PM" src="https://github.com/user-attachments/assets/d39095a3-749c-4297-8ef9-87dfa087a1ea" />
+
+11.
 
 
 
