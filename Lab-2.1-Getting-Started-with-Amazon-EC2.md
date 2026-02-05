@@ -100,6 +100,6 @@ Successful termination of the instance.
 
 <img width="494" height="56" alt="Screenshot 2026-02-05 at 1 14 27 PM" src="https://github.com/user-attachments/assets/c6499b99-f531-4d42-919d-0e722f497590" />
 
-
+<img width="500" height="144" alt="Screenshot 2026-02-05 at 1 15 34 PM" src="https://github.com/user-attachments/assets/94592774-09a3-409c-a338-043c5631bc1a" />
 
 
