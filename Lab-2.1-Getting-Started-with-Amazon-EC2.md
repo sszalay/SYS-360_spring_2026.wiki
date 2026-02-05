@@ -76,7 +76,13 @@ Screenshot of the instance running.
 
 12.
 
+### Deliverable 2:
 
+Screenshot of the successful connection to the new instance.
+
+<img width="839" height="482" alt="Screenshot 2026-02-05 at 1 08 20 PM" src="https://github.com/user-attachments/assets/b475d51c-2190-43b3-9bfa-32cb4e4e22d6" />
+
+13.
 
 
 
