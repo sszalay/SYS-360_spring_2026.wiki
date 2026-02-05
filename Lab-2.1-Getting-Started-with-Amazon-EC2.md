@@ -88,12 +88,17 @@ ssh -i /path/to/file.pem ec2-user@public-dns-of-instance
 
 13.
 
-Now to terminate the instance. Make sure you are in the `EC2 Console`. Go to `Instances/Instance State/Terminate`.
+Now to terminate the instance. Make sure you are in the `EC2 Console`. Go to `Instances/Instance State/Terminate`. Then Click terminate again.
 
 <img width="244" height="202" alt="Screenshot 2026-02-05 at 1 12 42 PM" src="https://github.com/user-attachments/assets/ffb247bd-8a8f-4905-a37c-695484c2e915" />
 
 14.
 
+### Deliverable 3:
+
+Successful termination of the instance.
+
+<img width="494" height="56" alt="Screenshot 2026-02-05 at 1 14 27 PM" src="https://github.com/user-attachments/assets/c6499b99-f531-4d42-919d-0e722f497590" />
 
 
 
