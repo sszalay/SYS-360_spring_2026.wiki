@@ -34,6 +34,26 @@ Then you will see this screen.
 
 5.
 
+Now to install the web service we run this command.
+
+```
+sudo yum install httpd -y
+```
+
+<img width="447" height="66" alt="Screenshot 2026-02-12 at 12 01 56 PM" src="https://github.com/user-attachments/assets/3314ed25-5bab-4452-b303-1f8416066dba" />
+
+Next run these commands to start and enable the service.
+
+```
+sudo systemctl start httpd
+sudo systemctl enable httpd
+sudo systemctl status httpd
+```
+
+
+<img width="963" height="533" alt="Screenshot 2026-02-12 at 12 04 19 PM" src="https://github.com/user-attachments/assets/814ae6fc-f622-4e9b-97c1-0a15abb73ba4" />
+
+6.
 
 
 
