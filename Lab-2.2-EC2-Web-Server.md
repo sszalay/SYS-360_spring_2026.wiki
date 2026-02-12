@@ -22,6 +22,17 @@ Also if you forgot to select your security group in the instance creation make s
 
 4.
 
+Then once all of the status checks have passed on the new instance you can connect to it with this command:
+
+```
+ssh -i /path/to/file.pem ec2-user@public-dns-of-instance
+```
+
+Then you will see this screen.
+
+<img width="955" height="523" alt="Screenshot 2026-02-12 at 11 57 22 AM" src="https://github.com/user-attachments/assets/db49c63c-f87f-47ab-a461-ebb77e230af6" />
+
+5.
 
 
 
