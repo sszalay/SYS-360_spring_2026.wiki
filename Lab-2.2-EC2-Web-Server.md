@@ -50,6 +50,7 @@ sudo systemctl enable httpd
 sudo systemctl status httpd
 ```
 
+Status should look like this.
 
 <img width="963" height="533" alt="Screenshot 2026-02-12 at 12 04 19 PM" src="https://github.com/user-attachments/assets/814ae6fc-f622-4e9b-97c1-0a15abb73ba4" />
 
