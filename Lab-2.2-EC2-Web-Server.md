@@ -16,6 +16,12 @@ Don't forget to select your key pair when making the new instance.
 
 3.
 
+Also if you forgot to select your security group in the instance creation make sure to do it now.
+
+<img width="474" height="310" alt="Screenshot 2026-02-12 at 11 52 28 AM" src="https://github.com/user-attachments/assets/4b7f4a6d-1242-4085-b243-3564ca93f05f" />
+
+4.
+
 
 
 
