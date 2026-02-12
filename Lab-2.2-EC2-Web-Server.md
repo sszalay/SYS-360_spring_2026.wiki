@@ -60,6 +60,9 @@ Status should look like this.
 
 Type the IP address of the instance in a browser window.
 
+*I couldn't connect to the web server on the browser*
+
+*Tried orginally on my own computer then re tried everything on a lab computer but still didn't work as I could not install PuTTY on the lab computers.*
 
 
 
