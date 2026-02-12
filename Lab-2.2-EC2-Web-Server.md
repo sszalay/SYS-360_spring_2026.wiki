@@ -56,6 +56,10 @@ Status should look like this.
 
 6.
 
+### Deliverable 1;
+
+Type the IP address of the instance in a browser window.
+
 
 
 
