@@ -50,8 +50,10 @@ Now again do the same thing with the `EC2-Admin` group.
 
 7.
 
+Go to: `User Groups > S3-Support > Users > Add Users`. Then select `user-1` and `Add user`. 
 
+<img width="1648" height="213" alt="{B6814DEA-48A0-4390-93A3-68BB198A4689}" src="https://github.com/user-attachments/assets/e5b61298-c08e-40ca-8554-38cd9e465795" />
 
-
+8.
 
 
