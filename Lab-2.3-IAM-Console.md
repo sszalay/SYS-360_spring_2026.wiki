@@ -46,6 +46,8 @@ Now again do the same thing with the `EC2-Admin` group.
 
 ## Task 2:
 
+#### *Add user-1 to the S3-Support Group*
+
 7.
 
 
