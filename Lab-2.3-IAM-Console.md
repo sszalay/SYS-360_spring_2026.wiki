@@ -122,3 +122,26 @@ Navigate to the `EC2 Console` and go to `Instances`. If you don't see anything t
 
 16.
 
+Notice that if you try to stop an instance it will fail because `user-2` does not have the permissions to.
+
+<img width="812" height="288" alt="{E8EA7E03-1A9C-4163-947A-9442EFB221B5}" src="https://github.com/user-attachments/assets/00c2cffe-0239-4a29-988a-18372c483212" />
+
+17.
+
+Now once again log out `user-2` and log in as `user-3`.
+
+```
+user-3
+Lab-Password3
+```
+
+18.
+
+Now try to stop an instance again. This time it works because `user-3` has the permissions to do so.
+
+### Deliverable 3:
+
+<img width="426" height="54" alt="{C15DF813-B5F1-4B2E-8024-340F1E44DF2A}" src="https://github.com/user-attachments/assets/ba80739f-a78e-405d-b65a-f7eb499c1088" />
+
+<img width="526" height="79" alt="{F1B7DFB5-CDFF-41B3-9A4C-7AB9D873DD50}" src="https://github.com/user-attachments/assets/afc2f24e-a4c0-4195-aca3-a9215dbfaf30" />
+
