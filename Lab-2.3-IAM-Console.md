@@ -54,6 +54,22 @@ Go to: `User Groups > S3-Support > Users > Add Users`. Then select `user-1` and 
 
 <img width="1648" height="213" alt="{B6814DEA-48A0-4390-93A3-68BB198A4689}" src="https://github.com/user-attachments/assets/e5b61298-c08e-40ca-8554-38cd9e465795" />
 
+#### *Add user-2 to the EC2-Support Group*
+
 8.
+
+Follow the same steps as the last user to add `user-2` to the `EC2-Support` Group.
+
+<img width="268" height="478" alt="{F08CA091-7B5D-44E5-9320-BEA973000415}" src="https://github.com/user-attachments/assets/51ff5f6e-ea7e-40f8-bb03-0759ed114f69" />
+
+#### *Add user-3 to the EC2-Admin Group*
+
+9.
+
+Follow the same steps as the last user to add `user-3` to the `EC2-Admin` Group.
+
+<img width="204" height="463" alt="{FC9D0523-34CC-47F2-9CD6-9436B37BEB4C}" src="https://github.com/user-attachments/assets/79031df6-d7b6-45d3-8594-6d52148bce6d" />
+
+10.
 
 
