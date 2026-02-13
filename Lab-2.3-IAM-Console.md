@@ -91,4 +91,11 @@ Lab-Password1
 
 12.
 
+Navigate to the `S3 Console` and click on the bucker `user-1` has access to.
+
+### Deliverable 1:
+
+<img width="440" height="483" alt="{9E8E64AD-EBA9-4689-81ED-B01939390C31}" src="https://github.com/user-attachments/assets/26bae2d9-d80a-4392-9fc5-b399b94e6ee9" />
+
+13.
 
