@@ -64,7 +64,7 @@ Type the IP address of the instance in a browser window.
 
 *Tried orginally on my own computer then re tried everything on a lab computer but still didn't work as I could not install PuTTY on the lab computers.*
 
-
+Try again but make sure that you have firewall rules for http
 
 
 
