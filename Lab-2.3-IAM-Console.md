@@ -70,6 +70,25 @@ Follow the same steps as the last user to add `user-3` to the `EC2-Admin` Group.
 
 <img width="204" height="463" alt="{FC9D0523-34CC-47F2-9CD6-9436B37BEB4C}" src="https://github.com/user-attachments/assets/79031df6-d7b6-45d3-8594-6d52148bce6d" />
 
+## Task 3:
+
 10.
+
+On the left side choose `Dashboard`. A Sign-in URL for IAM users in this account link is displayed on the right. It will look similar to: `https://123456789012.signin.aws.amazon.com/console`. Copy your Sign-in URL and paste into a new incognito browser window.
+
+<img width="365" height="248" alt="{60DECDED-1948-4C71-9ABC-313B8131F37C}" src="https://github.com/user-attachments/assets/d4b79587-3356-4dd2-8c2c-471bb45a6851" />
+
+<img width="440" height="483" alt="{9E8E64AD-EBA9-4689-81ED-B01939390C31}" src="https://github.com/user-attachments/assets/35d3623b-60f7-4c3b-91c8-7c6399b1f88c" />
+
+11.
+
+Next sign in as `user-1` with these creds.
+
+```
+user-1
+Lab-Password1
+```
+
+12.
 
 
