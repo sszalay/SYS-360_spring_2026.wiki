@@ -26,6 +26,24 @@ Then on the left select `User Groups`. Then select the `EC2-Support` group, and 
 
 4.
 
+You can press the `+` next to the policy to view its details.
+
+<img width="485" height="448" alt="{A0BF889D-083D-479F-B2AB-3C669EF2E242}" src="https://github.com/user-attachments/assets/40e64f4f-0c01-4dc9-ae5a-1be445f5c380" />
+
+5.
+
+Go back to the `User Groups` page, and choose the `S3-Support` group and choose the Permissions tab to view the policy details.
+
+<img width="469" height="782" alt="{B9D60A50-5739-471F-B269-F95341EEBC34}" src="https://github.com/user-attachments/assets/88f635d5-0a60-4c96-8a28-afac099d3532" />
+
+6.
+
+Now again do the same thing with the `EC2-Admin` group.
+
+<img width="417" height="708" alt="{66FA9F0E-9B32-4861-9C57-C462BCB685D3}" src="https://github.com/user-attachments/assets/4211fe48-959f-48d1-b0a8-bf1b917f0a0b" />
+
+7.
+
 
 
 
