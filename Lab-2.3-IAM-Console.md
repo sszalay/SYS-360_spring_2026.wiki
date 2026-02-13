@@ -99,3 +99,26 @@ Navigate to the `S3 Console` and click on the bucker `user-1` has access to.
 
 13.
 
+If you navigate to the `EC2 Console` you will notice that `user-1` does not have access.
+
+<img width="1074" height="89" alt="{4E4114EF-76CA-4F39-A8EF-0C28A216B5EF}" src="https://github.com/user-attachments/assets/99a16c1a-6dd7-4c9f-955b-a8cb1a276478" />
+
+14.
+
+Next sign out `user-1` and repaste and search the sign-in url in a private browser window. This time logging in as `user-2`.
+
+```
+user-2
+Lab-Password2
+```
+
+15.
+
+Navigate to the `EC2 Console` and go to `Instances`. If you don't see anything there make sure that the region is set correctly (N. Virginia).
+
+### Deliverable 2:
+
+<img width="865" height="227" alt="{CB208608-2763-4A66-8456-697429F66A32}" src="https://github.com/user-attachments/assets/c17be746-bd76-4367-bd8d-bb0a164b9c8e" />
+
+16.
+
