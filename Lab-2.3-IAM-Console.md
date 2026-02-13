@@ -12,6 +12,12 @@ To start this lab it was located here: `Cloud Foundations Course > Modules > Mod
 
 2.
 
+Then click on `user-1`. Notice that under the Permissions and Groups tabs that `user-1` has no permissions and is not a part of any groups.
+
+<img width="349" height="326" alt="{7F318E99-33C6-4C01-B7B6-9FE3B819C6D7}" src="https://github.com/user-attachments/assets/ffa8f93e-6da8-413c-96fa-0ee218f53b59" />
+
+3.
+
 
 
 
