@@ -4,6 +4,8 @@
 
 ## LAB STEPS & DELIVERABLES:
 
+## Task 1:
+
 1.
 
 To start this lab it was located here: `Cloud Foundations Course > Modules > Module 4 > Lab - 1 Introduction to AWS IAM`. Start the lab just like in previous labs. Then goto `IAM > Users`
@@ -41,6 +43,8 @@ Go back to the `User Groups` page, and choose the `S3-Support` group and choose 
 Now again do the same thing with the `EC2-Admin` group.
 
 <img width="417" height="708" alt="{66FA9F0E-9B32-4861-9C57-C462BCB685D3}" src="https://github.com/user-attachments/assets/4211fe48-959f-48d1-b0a8-bf1b917f0a0b" />
+
+## Task 2:
 
 7.
 
