@@ -78,8 +78,11 @@ When you get this kind of output that means it worked:
 
 <img width="448" height="280" alt="Screenshot 2026-03-10 at 5 29 48 PM" src="https://github.com/user-attachments/assets/e7a26442-8e66-4afc-93f6-83da09bb4582" />
 
-
 4.
 
 #### *Connect to Instance*
+
+
+
+
 
