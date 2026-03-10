@@ -94,4 +94,9 @@ Then use ssh to connnect:
 ssh -i newKey.pem ec2-user@ec2-3-228-217-140.compute-1.amazonaws.com
 ```
 
+### Deliverable 2:
+
+If it didn't work make sure you have correct permissions on the key file.
+
+<img width="564" height="495" alt="Screenshot 2026-03-10 at 5 37 17 PM" src="https://github.com/user-attachments/assets/a5626337-f64f-44a6-96d2-d53706a561e7" />
 
