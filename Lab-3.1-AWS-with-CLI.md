@@ -69,7 +69,7 @@ Next to launch an instance from the CLI you need these pieces of info:
 Then put it together like this:
 
 ```
-aws ec2 run-instances --images-id ami-02dfbd4ff395f2a1b --count 1 --instance-type t3.micro --key-name Lab\ 1.2.pem --security-groups scott_SG_us-east-1 --region us-east-1
+aws ec2 run-instances --image-id ami-02dfbd4ff395f2a1b --count 1 --instance-type t3.micro --key-name Lab\ 1.2.pem --security-groups scott_SG_us-east-1 --region us-east-1
 ```
 
 
