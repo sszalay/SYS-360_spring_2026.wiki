@@ -116,6 +116,9 @@ Then run this command with your instance id:
 ﻿﻿aws ec2 terminate-instances --instance-ids i-003e0b320c310d349
 ```
 
+### Deliverable 3:
+
+<img width="1456" height="195" alt="Screenshot 2026-03-10 at 5 41 50 PM" src="https://github.com/user-attachments/assets/4c45b7f5-46f4-4193-9fe0-237dcb9b3edb" />
 
 
 
