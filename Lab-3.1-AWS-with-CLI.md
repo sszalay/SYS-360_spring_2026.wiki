@@ -69,8 +69,12 @@ Next to launch an instance from the CLI you need these pieces of info:
 Then put it together like this:
 
 ```
-aws ec2 run-instances --image-id ami-02dfbd4ff395f2a1b --count 1 --instance-type t3.micro --key-name Lab\ 1.2.pem --security-groups scott_SG_us-east-1 --region us-east-1
+aws ec2 run-instances --image-id ami-02dfbd4ff395f2a1b --count 1 --instance-type t3.micro --key-name newKey --security-groups scott_SG_us-east-1 --region us-east-1
 ```
 
+When you get this kind of output that means it worked:
 
+### Deliverable 1:
+
+<img width="745" height="707" alt="Screenshot 2026-03-10 at 5 22 39 PM" src="https://github.com/user-attachments/assets/01c6f7f6-d743-4ee9-87a4-45f3e412dd19" />
 
