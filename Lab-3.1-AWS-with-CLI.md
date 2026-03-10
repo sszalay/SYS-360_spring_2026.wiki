@@ -40,6 +40,13 @@ Then it will display the `access key, secret key, and session token`
 
 <img width="417" height="503" alt="Screenshot 2026-03-10 at 4 46 09 PM" src="https://github.com/user-attachments/assets/f909cad2-db57-4ed3-ba3a-701d34e29b81" />
 
+Next in the terminal i ran:
+
+```
+aws configure
+```
+
+This command will ask for a bunch of information. You can just put whatever you want for now. Now the `.aws` folder show be made. Now we can edit the credentials file.
 
 
 
