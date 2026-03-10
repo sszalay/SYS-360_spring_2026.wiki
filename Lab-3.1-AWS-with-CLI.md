@@ -52,6 +52,10 @@ Paste in the info from the AWS CLI.
 
 <img width="595" height="547" alt="Screenshot 2026-03-10 at 4 55 03 PM" src="https://github.com/user-attachments/assets/8f7d733d-291d-49db-9c64-799b952d6b22" />
 
+Then make sure that the `config` file looks like this:
+
+<img width="620" height="537" alt="Screenshot 2026-03-10 at 4 57 13 PM" src="https://github.com/user-attachments/assets/ea19abbc-6c5f-4656-bec9-8ff347bcfa4f" />
+
 
 
 
