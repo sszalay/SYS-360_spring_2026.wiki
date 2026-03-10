@@ -48,7 +48,7 @@ aws configure
 
 This command will ask for a bunch of information. You can just put whatever you want for now. Now the `.aws` folder show be made. Now we can edit the credentials file.
 
-Paste in the info from the AWS CLI.
+Paste in the info from the AWS Console.
 
 <img width="595" height="547" alt="Screenshot 2026-03-10 at 4 55 03 PM" src="https://github.com/user-attachments/assets/8f7d733d-291d-49db-9c64-799b952d6b22" />
 
