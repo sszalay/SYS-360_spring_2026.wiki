@@ -28,3 +28,22 @@ aws --version
 
 #### *Configure AWS CLI*
 
+Goto AWS details:
+
+<img width="111" height="54" alt="Screenshot 2026-03-10 at 4 45 08 PM" src="https://github.com/user-attachments/assets/963538f9-b84b-422b-8d67-74ecb70c5659" />
+
+Click Show:
+
+<img width="159" height="54" alt="Screenshot 2026-03-10 at 4 45 18 PM" src="https://github.com/user-attachments/assets/8e74d898-e352-4530-9a13-b02c277a4679" />
+
+Then it will display the `access key, secret key, and session token`
+
+<img width="417" height="503" alt="Screenshot 2026-03-10 at 4 46 09 PM" src="https://github.com/user-attachments/assets/f909cad2-db57-4ed3-ba3a-701d34e29b81" />
+
+
+
+
+
+
+
+
