@@ -56,6 +56,10 @@ Then make sure that the `config` file looks like this:
 
 <img width="620" height="537" alt="Screenshot 2026-03-10 at 4 57 13 PM" src="https://github.com/user-attachments/assets/ea19abbc-6c5f-4656-bec9-8ff347bcfa4f" />
 
+3.
+
+#### *Launch an AWS Instance*
+
 
 
 
