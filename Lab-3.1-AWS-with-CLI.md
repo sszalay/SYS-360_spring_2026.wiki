@@ -82,7 +82,16 @@ When you get this kind of output that means it worked:
 
 #### *Connect to Instance*
 
+You can run this command to get the *Public IP* and *Public DNS*:
 
+```
+aws ec2 describe-instances
+```
 
+Then use ssh to connnect:
+
+```
+ssh -i newKey.pem ec2-user@ec2-3-228-217-140.compute-1.amazonaws.com
+```
 
 
