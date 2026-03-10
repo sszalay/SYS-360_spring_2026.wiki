@@ -4,6 +4,8 @@
 
 1.
 
+#### *Install AWS CLI*
+
 Follow the link to install AWS CLI. I'm on mac so ran these commands:
 
 Run this first:
@@ -21,3 +23,8 @@ After to make sure it works run these:
 which aws
 aws --version
 ```
+
+2.
+
+#### *Configure AWS CLI*
+
