@@ -76,5 +76,10 @@ When you get this kind of output that means it worked:
 
 ### Deliverable 1:
 
-<img width="745" height="707" alt="Screenshot 2026-03-10 at 5 22 39 PM" src="https://github.com/user-attachments/assets/01c6f7f6-d743-4ee9-87a4-45f3e412dd19" />
+<img width="448" height="280" alt="Screenshot 2026-03-10 at 5 29 48 PM" src="https://github.com/user-attachments/assets/e7a26442-8e66-4afc-93f6-83da09bb4582" />
+
+
+4.
+
+#### *Connect to Instance*
 
