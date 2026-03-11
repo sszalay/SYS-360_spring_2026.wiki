@@ -10,3 +10,18 @@ Re copy this info to the `~/.aws/credentials` file.
 
 <img width="502" height="443" alt="Screenshot 2026-03-11 at 4 32 53 PM" src="https://github.com/user-attachments/assets/df95b56d-3686-4088-8eba-6793a6eedfe3" />
 
+Then I used this command to start a `Linux` instance:
+
+```
+aws ec2 run-instances --image-id ami-02dfbd4ff395f2a1b --count 1 --instance-type t3.micro --key-name newKey --security-groups scott_SG_us-east-1 --region us-east-1
+```
+
+And this is the command that I used to start a `Windows` instance:
+
+```
+```
+
+
+
+
+
