@@ -101,4 +101,8 @@ Go to Security groups and add this rule to the security group the windows instan
 
 <img width="869" height="118" alt="Screenshot 2026-03-11 at 5 14 53 PM" src="https://github.com/user-attachments/assets/86ae7dcb-26b3-4cf4-8e81-d8572df33c31" />
 
+### Deliverable 4:
+
+<img width="1015" height="660" alt="Screenshot 2026-03-11 at 5 17 46 PM" src="https://github.com/user-attachments/assets/d7fce20c-91f8-46a9-87b0-ed0c19796230" />
+
 
