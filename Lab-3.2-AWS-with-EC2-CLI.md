@@ -32,5 +32,31 @@ aws ec2 describe-instances
 
 #### *Query specific information on Instances from CLI*
 
+### Deliverable 1:
+
+This command displays only the instance ids for both of the running instances.
+
+```
+aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" --query 'Reservations[].Instances[].InstanceId' --output text
+```
+
+<img width="629" height="176" alt="Screenshot 2026-03-11 at 4 51 29 PM" src="https://github.com/user-attachments/assets/e2afa1b2-0c4d-499c-83ac-a3f7705c7f71" />
+
+
+### Deliverable 2:
+
+
+
+### Deliverable 3:
+
+
+
+
+
+
+
+
+
+
 
 
