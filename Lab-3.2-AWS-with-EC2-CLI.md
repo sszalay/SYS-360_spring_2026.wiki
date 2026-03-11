@@ -65,8 +65,17 @@ aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" "
 
 <img width="632" height="257" alt="Screenshot 2026-03-11 at 4 58 56 PM" src="https://github.com/user-attachments/assets/2bfad582-b31f-4d6e-828d-2e81dfb48eda" />
 
+3.
 
+#### *Use RDP to Connect to your Windows Instance*
 
+On the EC2 Console click on the windows instance and click connect.
+
+<img width="491" height="157" alt="Screenshot 2026-03-11 at 5 00 45 PM" src="https://github.com/user-attachments/assets/1f2b2a75-2d41-4fec-9bec-adac0a00e5d6" />
+
+Then change to the *RDP Client* tab.
+
+<img width="153" height="67" alt="Screenshot 2026-03-11 at 5 01 17 PM" src="https://github.com/user-attachments/assets/3d4f053a-c43d-426b-bd14-1141e76a645a" />
 
 
 
