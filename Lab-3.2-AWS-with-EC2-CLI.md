@@ -50,14 +50,20 @@ This command displays a table with the instance ID's and the public IP's for the
 ```
 aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" --query 'Reservations[].Instances[].{InstanceId:InstanceId,PublicIp:PublicIpAddress}' --output table
 ```
+
 <img width="625" height="281" alt="Screenshot 2026-03-11 at 4 56 37 PM" src="https://github.com/user-attachments/assets/a1fb37e9-6bf9-4e84-8441-8ef37aecd27a" />
-
-
 
 ### Deliverable 3:
 
 
+This command displays a table with the instance ID's and the public IP's for only the running Windows instances:
 
+```
+aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" "Name=platform,Values=windows" --query 'Reservations[].Instances[].{InstanceId:InstanceId,PublicIp:PublicIpAddress}' --output table
+
+```
+
+<img width="632" height="257" alt="Screenshot 2026-03-11 at 4 58 56 PM" src="https://github.com/user-attachments/assets/2bfad582-b31f-4d6e-828d-2e81dfb48eda" />
 
 
 
