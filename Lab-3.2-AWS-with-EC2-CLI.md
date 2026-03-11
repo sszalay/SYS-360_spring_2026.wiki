@@ -78,13 +78,27 @@ Then change to the *RDP Client* tab.
 <img width="153" height="67" alt="Screenshot 2026-03-11 at 5 01 17 PM" src="https://github.com/user-attachments/assets/3d4f053a-c43d-426b-bd14-1141e76a645a" />
 
 Click download for the `.rdp` file
-If you are on MAC make sure to download the *Windows App*.
 
 <img width="306" height="84" alt="Screenshot 2026-03-11 at 5 03 24 PM" src="https://github.com/user-attachments/assets/34a030af-cff9-4cc4-ba95-a6c94bfe27da" />
 
 Next decrypt the password for rdp with your private key.
 
+If you are on MAC make sure to download the *Windows App*.
+
 Then add a new PC on the Windows App and input the credentials for rdp.
 
 <img width="496" height="558" alt="Screenshot 2026-03-11 at 5 10 01 PM" src="https://github.com/user-attachments/assets/d8d249a2-6a03-4a32-8634-9126f26ed423" />
+
+Add the Public IP of Public DNS.
+
+<img width="401" height="64" alt="Screenshot 2026-03-11 at 5 11 53 PM" src="https://github.com/user-attachments/assets/418c9f38-e70c-47a9-b431-9b6858b2d358" />
+
+Next if you can connect this could because we need to allow the connection.
+
+<img width="1177" height="92" alt="Screenshot 2026-03-11 at 5 13 15 PM" src="https://github.com/user-attachments/assets/7778883e-d28c-49e8-81bf-663abd754c8d" />
+
+Go to Security groups and add this rule to the security group the windows instance is on.
+
+<img width="869" height="118" alt="Screenshot 2026-03-11 at 5 14 53 PM" src="https://github.com/user-attachments/assets/86ae7dcb-26b3-4cf4-8e81-d8572df33c31" />
+
 
