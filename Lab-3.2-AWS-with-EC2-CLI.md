@@ -45,6 +45,13 @@ aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" -
 
 ### Deliverable 2:
 
+This command displays a table with the instance ID's and the public IP's for the running instances:
+
+```
+aws ec2 describe-instances --filters "Name=instance-state-name,Values=running" --query 'Reservations[].Instances[].{InstanceId:InstanceId,PublicIp:PublicIpAddress}' --output table
+```
+<img width="625" height="281" alt="Screenshot 2026-03-11 at 4 56 37 PM" src="https://github.com/user-attachments/assets/a1fb37e9-6bf9-4e84-8441-8ef37aecd27a" />
+
 
 
 ### Deliverable 3:
