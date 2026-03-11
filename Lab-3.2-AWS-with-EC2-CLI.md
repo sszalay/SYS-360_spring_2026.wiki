@@ -16,9 +16,10 @@ Then I used this command to start a `Linux` instance:
 aws ec2 run-instances --image-id ami-02dfbd4ff395f2a1b --count 1 --instance-type t3.micro --key-name newKey --security-groups scott_SG_us-east-1 --region us-east-1
 ```
 
-And this is the command that I used to start a `Windows` instance:
+Change the AMI ID for windows. This is the command that I used to start a `Windows` instance:
 
 ```
+aws ec2 run-instances --image-id ami-031283482dcfced88 --count 1 --instance-type t3.micro --key-name newKey --security-groups scott_SG_us-east-1 --region us-east-1
 ```
 
 
