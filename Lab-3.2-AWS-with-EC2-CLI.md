@@ -22,7 +22,11 @@ Change the AMI ID for windows. This is the command that I used to start a `Windo
 aws ec2 run-instances --image-id ami-031283482dcfced88 --count 1 --instance-type t3.micro --key-name newKey --security-groups scott_SG_us-east-1 --region us-east-1
 ```
 
+Then after starting the new instances I ran this command:
 
+```
+aws ec2 describe-instances
+```
 
 
 
