@@ -77,6 +77,10 @@ Then change to the *RDP Client* tab.
 
 <img width="153" height="67" alt="Screenshot 2026-03-11 at 5 01 17 PM" src="https://github.com/user-attachments/assets/3d4f053a-c43d-426b-bd14-1141e76a645a" />
 
+Click download for the `.rdp` file
+
+<img width="306" height="84" alt="Screenshot 2026-03-11 at 5 03 24 PM" src="https://github.com/user-attachments/assets/34a030af-cff9-4cc4-ba95-a6c94bfe27da" />
+
 
 
 
