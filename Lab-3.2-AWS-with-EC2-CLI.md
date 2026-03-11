@@ -28,5 +28,9 @@ Then after starting the new instances I ran this command:
 aws ec2 describe-instances
 ```
 
+2.
+
+#### *Query specific information on Instances from CLI*
+
 
 
