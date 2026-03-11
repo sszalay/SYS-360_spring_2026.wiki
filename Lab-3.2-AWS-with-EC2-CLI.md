@@ -105,3 +105,11 @@ Go to Security groups and add this rule to the security group the windows instan
 
 <img width="1023" height="660" alt="Screenshot 2026-03-11 at 5 18 16 PM" src="https://github.com/user-attachments/assets/8eb82d50-dfbe-49ac-84ce-d03948b79d3a" />
 
+4.
+
+#### *Terminate Instances*
+
+### Deliverable 5:
+
+
+<img width="366" height="155" alt="Screenshot 2026-03-11 at 5 20 30 PM" src="https://github.com/user-attachments/assets/ae890a39-5acf-41ae-bef8-0ad465884f89" />
